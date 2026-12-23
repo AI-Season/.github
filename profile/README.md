@@ -41,7 +41,7 @@
 | 🗺️ **Campaign** | 6 weeks · 12 levels (10 learning + 2 boss fights) |
 | 🗣️ **Language** | Urdu explanations, English code and materials |
 | 🧩 **Starting level** | 0. No coding or AI experience needed |
-| 🪙 **Entry fee** | Early-bird PKR 3,000 until 30th November 2026, then PKR 4,500 |
+| 🪙 **Entry fee** | Early-bird PKR 3,000 until 31st December 2026, then PKR 4,500 |
 | 🏆 **Top 3 loot** | The top 3 scorers across both tests get their full fee back |
 | 🎖️ **Certificate** | Verifiable online at [aiseason.tech/verify](https://aiseason.tech/verify) |
 
@@ -137,7 +137,7 @@ Cohort 02 runs from 1st January 2027 to 12th February 2027. Enrolment is open no
 <details>
 <summary><b>How much does it cost?</b></summary>
 
-PKR 3,000 early-bird until 30th November 2026, then PKR 4,500. See [course fees in Pakistan](https://aiseason.tech/ai-course-fees-in-pakistan) or [fees for India](https://aiseason.tech/ai-course-fees-in-india).
+PKR 3,000 early-bird until 31st December 2026, then PKR 4,500. See [course fees in Pakistan](https://aiseason.tech/ai-course-fees-in-pakistan) or [fees for India](https://aiseason.tech/ai-course-fees-in-india).
 </details>
 
 <details>
@@ -164,6 +164,9 @@ More answers: **[aiseason.tech/faq](https://aiseason.tech/faq)**
 [LangGraph tutorial](https://aiseason.tech/langgraph-tutorial) ·
 [RAG AI agents](https://aiseason.tech/rag-ai-agents) ·
 [MCP course](https://aiseason.tech/mcp-course) ·
+[AI automation course](https://aiseason.tech/ai-automation-course) ·
+[n8n course in Urdu](https://aiseason.tech/n8n-course-in-urdu) ·
+[Agentic AI course](https://aiseason.tech/agentic-ai-course) ·
 [Voice AI agent](https://aiseason.tech/voice-ai-agent) ·
 [AI agent projects](https://aiseason.tech/ai-agent-projects) ·
 [Free AI agents course](https://aiseason.tech/free-ai-agents-course) ·
